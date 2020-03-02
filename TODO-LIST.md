@@ -1,0 +1,1 @@
+[] Tester une convolution simple pour voir les bords [ImageJ -Find Edges](https://imagej.nih.gov/ij/docs/guide/146-29.html). 
